@@ -1,0 +1,21 @@
+{
+ "artifacts": [
+  ".gitattributes",
+  "Dockerfile",
+  "README.md",
+  "assets",
+  "assets/szl-card",
+  "assets/szl-card/mesh-receipts.svg",
+  "assets/szl-card/org-context.svg",
+  "default.conf",
+  "index.html",
+  "style.css"
+ ],
+ "generated_utc": "2026-11-26T23:34:53Z",
+ "head": "0f4de64b83e7824b4d69247829d934b8ab3deeb7",
+ "kind": "space",
+ "renderer": "device stdlib fibonacci-axon v11",
+ "repo": "SZLHOLDINGS/szl-provenance-pitch",
+ "schema": "szl-holo-card/v1.1-ds-sp",
+ "sig_namespace": "file"
+}
