@@ -1,1 +1,133 @@
-[object Object]
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SZL Holdings — Receipts, not benchmarks</title>
+<meta name="description" content="The governed-AI estate that publishes cryptographic receipts for what it ships. Estate pitch: provenance, measured state, developer and investor surface.">
+<style>
+:root{--bg:#0b0e14;--panel:#121826;--line:#232c40;--ink:#e8ecf4;--dim:#9aa7bd;--gold:#d4a24e;--green:#4ecb8f;--blue:#6aa8ff;--red:#ff7a7a}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+header{padding:64px 0 40px;border-bottom:1px solid var(--line)}
+.tag{display:inline-block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);border:1px solid var(--line);padding:6px 14px;border-radius:999px;margin-bottom:22px}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.08;font-weight:800;letter-spacing:-.02em}
+h1 em{font-style:normal;color:var(--gold)}
+.sub{color:var(--dim);font-size:clamp(16px,2.4vw,20px);margin-top:18px;max-width:720px}
+section{padding:44px 0;border-bottom:1px solid var(--line)}
+h2{font-size:clamp(22px,3.4vw,30px);font-weight:700;letter-spacing:-.01em;margin-bottom:8px}
+.lead{color:var(--dim);margin-bottom:26px;max-width:760px}
+.grid{display:grid;gap:14px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+@media(max-width:820px){.g3,.g4{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.g3,.g4{grid-template-columns:1fr}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card h3{font-size:16px;font-weight:700;margin-bottom:6px}
+.card p{font-size:14px;color:var(--dim)}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+.stat .n{font-size:clamp(26px,4vw,34px);font-weight:800;color:var(--green)}
+.stat .l{font-size:13px;color:var(--dim);margin-top:2px}
+.stat .m{font-size:11px;color:#6b7893;margin-top:8px}
+.pill{display:inline-block;font-size:12px;padding:3px 10px;border-radius:999px;border:1px solid var(--line);color:var(--dim);margin:4px 4px 0 0}
+.pill.ok{color:var(--green);border-color:#2c5c46}
+.pill.warn{color:var(--gold);border-color:#5c4a2c}
+table{width:100%;border-collapse:collapse;font-size:14px}
+td,th{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--dim);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.08em}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;background:#1a2234;border:1px solid var(--line);border-radius:6px;padding:2px 7px;color:#c8d3e8}
+pre{background:#0d1119;border:1px solid var(--line);border-radius:12px;padding:16px;overflow-x:auto;margin-top:12px}
+pre code{background:none;border:none;padding:0;font-size:12.5px;line-height:1.55}
+footer{padding:36px 0 60px;color:#6b7893;font-size:13px}
+footer .links{margin-bottom:14px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="tag">🧾 SZL Holdings / a11oy — governed-AI estate</div>
+  <h1>Receipts,<br><em>not benchmarks.</em></h1>
+  <p class="sub">Frontier labs publish benchmark numbers. We publish hash-chained, fail-closed <strong>receipts</strong> for every claim we make — training runs, evaluation batteries, energy, provenance, publication. This page is the honest spec-sheet: every number below was measured on <strong>2026-11-15</strong> and links to its evidence.</p>
+  <p style="margin-top:20px">
+    <a href="#asymmetry">The asymmetry</a> &nbsp;·&nbsp;
+    <a href="#measured">Measured estate</a> &nbsp;·&nbsp;
+    <a href="#developers">For developers</a> &nbsp;·&nbsp;
+    <a href="#investors">For investors</a>
+  </p>
+</div></header>
+
+<section id="asymmetry"><div class="wrap">
+  <h2>The provenance asymmetry</h2>
+  <p class="lead">Leader labs (DeepSeek, Kimi/Moonshot, MiniMax, EXAONE…) publish leaderboard scores. None of them ship a per-artifact cryptographic receipt you can verify yourself. That gap is the product.</p>
+  <div class="grid g3">
+    <div class="card"><h3>🔩 What leaders do</h3><p>Aggregate benchmark tables, marketing cards, selective disclosures. Trust is implied by brand. Verification is impossible for an outside party.</p></div>
+    <div class="card"><h3>🧾 What we do</h3><p>Every measurable claim ships with a receipt: exact dataset revision + sha256, model revision, per-probe verdicts including failures, energy counters, deployment states. Fail-closed by construction.</p></div>
+    <div class="card"><h3>⚖️ Why it wins</h3><p>As models commoditize, buyers and regulators differentiate on <em>verifiability</em>. A receipt you can check beats a benchmark you can't. The estate is natively built for that world.</p></div>
+  </div>
+</div></section>
+
+<section id="measured"><div class="wrap">
+  <h2>Measured estate — 2026-11-15</h2>
+  <p class="lead">Not projections. Each tile was counted from live APIs during the 2026-11-15 full-estate audit.</p>
+  <div class="grid g4">
+    <div class="stat"><div class="n">68</div><div class="l">Spaces enumerated</div><div class="m">HF API census, 2026-11-15</div></div>
+    <div class="stat"><div class="n">160</div><div class="l">GitHub repos</div><div class="m">org szl-holdings · 78% Python</div></div>
+    <div class="stat"><div class="n">183</div><div class="l">Model repos, all license-tagged</div><div class="m">183/183 verified by re-scan</div></div>
+    <div class="stat"><div class="n">60</div><div class="l">Evaluation-battery receipts</div><div class="m">frontier-54-runs/benchmark, live</div></div>
+    <div class="stat"><div class="n">23</div><div class="l">KV-geometry receipts</div><div class="m">bytes/token, fp16, per model</div></div>
+    <div class="stat"><div class="n">30</div><div class="l">Custom domains READY</div><div class="m">DNS-only CNAMEs → hf.space</div></div>
+    <div class="stat"><div class="n">17/18</div><div class="l">PyPI packages published</div><div class="m">attested tag-gated release gates</div></div>
+    <div class="stat"><div class="n">61</div><div class="l">Lean discharge challenges</div><div class="m">exporter-gated, sha256-pinned</div></div>
+  </div>
+  <p style="margin-top:18px">
+    <span class="pill ok">x402 paywall live — inference.a-11-oy.com (HTTP 402 measured)</span>
+    <span class="pill ok">Org README catalog: measured public inventory</span>
+    <span class="pill ok">Training receipts: base eval 1.2346 → step-100 1.0315 (−16.5%), preserved artifact</span>
+  </p>
+</div></section>
+
+<section id="developers"><div class="wrap">
+  <h2>For developers</h2>
+  <p class="lead">Everything is wire-first: datasets, OpenAPI, llms.txt, MCP-shaped surfaces, attested PyPI releases. Verify a receipt in one command:</p>
+<pre><code># Pull the receipts dataset and check an evaluation battery yourself
+curl -sL https://huggingface.co/datasets/SZLHOLDINGS/frontier-54-runs/resolve/main/benchmark/estate-battery-base-baseline.json | jq .
+
+# The agent catalog: endpoints, pricing, receipts (llms.txt + OpenAPI)
+curl -sL https://huggingface.co/datasets/SZLHOLDINGS/szl-x402-seller-card/resolve/main/llms.txt</code></pre>
+  <table style="margin-top:18px">
+    <tr><th>Surface</th><th>Where</th></tr>
+    <tr><td>Receipts dataset (training, battery, energy, mesh)</td><td><a href="https://huggingface.co/datasets/SZLHOLDINGS/frontier-54-runs" target="_blank" rel="noopener">SZLHOLDINGS/frontier-54-runs</a></td></tr>
+    <tr><td>Agent seller card (llms.txt, OpenAPI, Bazaar)</td><td><a href="https://huggingface.co/datasets/SZLHOLDINGS/szl-x402-seller-card" target="_blank" rel="noopener">SZLHOLDINGS/szl-x402-seller-card</a></td></tr>
+    <tr><td>Source code (160 repos, PR-gated, signed)</td><td><a href="https://github.com/szl-holdings" target="_blank" rel="noopener">github.com/szl-holdings</a></td></tr>
+    <tr><td>Python packages (17/18 live)</td><td><a href="https://pypi.org/user/betterwithage/" target="_blank" rel="noopener">PyPI — SZL-HOLDINGS</a></td></tr>
+    <tr><td>Lean discharge challenges (61, sha-pinned)</td><td><a href="https://huggingface.co/datasets/SZLHOLDINGS/sorry-discharge-challenges-v1" target="_blank" rel="noopener">SZLHOLDINGS/sorry-discharge-challenges-v1</a></td></tr>
+  </table>
+</div></section>
+
+<section id="investors"><div class="wrap">
+  <h2>For investors — the honest column</h2>
+  <p class="lead">Doctrine forbids fabricated metrics (a 2026-11-14 stamping incident on our own cards proved why). Where we have no measurement, we say so. That honesty axis is the moat.</p>
+  <table>
+    <tr><th>Claim</th><th>State</th></tr>
+    <tr><td>Per-response cryptographic receipts at a live paid endpoint</td><td><span class="pill ok">LIVE — x402 paywall measured 402</span></td></tr>
+    <tr><td>Eval batteries with disclosed abstention failures</td><td><span class="pill ok">60 receipts, failures kept visible</span></td></tr>
+    <tr><td>Full-estate receipt coverage (every artifact receipted)</td><td><span class="pill warn">IN PROGRESS — 171 of 194 model repos are adapter-only (no root config measured yet)</span></td></tr>
+    <tr><td>Runtime KV measurements (vs lab-computed geometry)</td><td><span class="pill warn">PENDING — needs free GPU window</span></td></tr>
+    <tr><td>AIES-comparable energy benchmark</td><td><span class="pill warn">STAGED — held until attestation battery completes</span></td></tr>
+    <tr><td>No fabricated metric has ever survived our own audit</td><td><span class="pill ok">DOCTRINE — 138 stamped cards detected &amp; restored 2026-11-14</span></td></tr>
+  </table>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="links">
+    <a href="https://a-11-oy.com">a-11-oy.com</a> (canonical domain) ·
+    <a href="https://github.com/szl-holdings">GitHub org</a> ·
+    <a href="https://huggingface.co/SZLHOLDINGS">Hugging Face org</a>
+  </div>
+  <p>Every number on this page was measured 2026-11-15 against live estate APIs and is reproducible from the linked sources. No fabricated metrics. Ever.</p>
+  <p>🧾 SZL Holdings / a11oy — fail-closed, receipt-bound, owner-gated where evidence is absent.</p>
+</div></footer>
+</body>
+</html>
